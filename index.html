@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Little Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CHESS ENTRANCE -->
+  <main id="chessPage" class="chess-page">
+
+    <header class="game-header">
+      <p class="tiny-heading">A LITTLE CHALLENGE</p>
+      <h1>BEAT ME IF YOU CAN!!</h1>
+      <p>Let's see what you've got. ♟</p>
+    </header>
+
+    <section class="chess-card">
+
+      <div class="player-info">
+        <span class="avatar">♔</span>
+        <div>
+          <strong>You</strong>
+          <small>White pieces</small>
+        </div>
+      </div>
+
+      <div id="board" class="board"></div>
+
+      <div class="player-info bot-info">
+        <span class="avatar">♚</span>
+        <div>
+          <strong>Computer</strong>
+          <small>Black pieces</small>
+        </div>
+      </div>
+
+      <p id="gameStatus" class="game-status">
+        Your move. Good luck!
+      </p>
+
+      <div class="game-buttons">
+        <button id="undoButton" class="secondary-button">Undo</button>
+        <button id="restartButton" class="green-button">Restart</button>
+      </div>
+
+      <p class="game-footer">♧ Take your time. ♧</p>
+
+    </section>
+  </main>
+
+
+  <!-- BIRTHDAY WEBSITE -->
+  <main id="surpriseSite" hidden>
+
+    <!-- NAVIGATION -->
+    <nav class="navigation">
+      <span class="nav-logo">♡</span>
+
+      <div>
+        <button data-go="welcome">Home</button>
+        <button data-go="song">Favorite Song</button>
+        <button data-go="letter">Letter</button>
+      </div>
+    </nav>
+
+
+    <!-- PAGE 1: WELCOME -->
+    <section class="site-page active" id="welcome">
+
+      <div class="welcome-card">
+
+        <div class="flower flower-one">✿</div>
+        <div class="flower flower-two">❀</div>
+
+        <p class="tiny-heading">
+          A SPECIAL DAY FOR SOMEONE SPECIAL
+        </p>
+
+        <h1>Happy Birthday!</h1>
+
+        <p class="script-text">To my favorite person ♡</p>
+
+        <div class="birthday-illustration">
+          <div class="cake">🎂</div>
+          <div class="sparkle">✧</div>
+          <div class="little-heart">♡</div>
+        </div>
+
+        <p class="welcome-message">
+          Today is all about you.
+          I made a little something to make your day
+          extra special.
+        </p>
+
+        <button class="green-button" data-go="song">
+          Let's begin ♡
+        </button>
+
+      </div>
+
+      <p class="bottom-note">
+        made with love and little flowers
+      </p>
+
+    </section>
+
+
+    <!-- PAGE 2: FAVORITE SONG -->
+    <section class="site-page" id="song">
+
+      <div class="section-heading">
+
+        <p class="tiny-heading">A LITTLE SONG FOR YOU</p>
+
+        <h1>Your Favorite Song ♡</h1>
+
+        <p>Some songs just feel a little more special.</p>
+
+      </div>
+
+      <div class="song-card">
+
+        <div class="song-decoration">♫</div>
+
+        <p class="song-label">NOW PLAYING</p>
+
+        <h2>Mr. Loverman</h2>
+
+        <p class="song-artist">Ricky Montgomery</p>
+
+        <div class="song-player">
+
+          <iframe
+            src="https://open.spotify.com/embed/track/2IVsRhKrx8hlQBOWy4qebo?utm_source=generator"
+            width="100%"
+            height="152"
+            frameborder="0"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy">
+          </iframe>
+
+        </div>
+
+        <p class="song-note">
+          A little song dedicated to your special day. ♡
+        </p>
+
+      </div>
+
+      <div class="page-navigation">
+
+        <button class="secondary-button" data-go="welcome">
+          Back
+        </button>
+
+        <button class="green-button" data-go="letter">
+          Next page ♡
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- PAGE 3: LETTER -->
+    <section class="site-page" id="letter">
+
+      <div class="letter-paper">
+
+        <div class="letter-decoration">✿ ❀ ✿</div>
+
+        <p class="tiny-heading">A LETTER FROM ME TO YOU</p>
+
+        <h1>Dear Andrei,</h1>
+
+        <div class="letter-content">
+
+          <p>
+            Happy birthday, daddy!!!!
+          </p>
+
+          <p>
+           Happy birthday, Daddy! I hope you have the happiest birthday because you deserve all the love, happiness, and blessings in this world. I pray that God continues to guide you, protect you, and give you good health and strength in everything you do. I hope all your dreams, goals, and silent prayers come true. May this new chapter of your life bring you more opportunities, beautiful experiences, and countless reasons to smile.
+
+I just want to take this opportunity to remind you how much you mean to me. I'm genuinely so thankful that I have you in my life. Thank you for being someone I can run to, someone who makes my days better, and someone who gives me reasons to smile even when things aren't going well. Thank you for your patience, understanding, love, and all the little things you do that you probably don't even realize mean so much to me.
+
+I know life isn't always easy, and there are days when you get tired, stressed, or overwhelmed by everything happening around you. I hope you never forget that you don't always have to figure everything out on your own. I'm always rooting for you, and I hope you give yourself enough time to rest whenever things become too much. Please take care of yourself, eat on time, get enough sleep, and don't push yourself too hard. Your health and happiness matter so much to me.
+
+I'm so proud of the person you are and the person you're becoming. I hope you never lose the little things that make you who you are. Keep chasing your dreams, keep working hard, and never doubt your capabilities. Even when things don't go according to plan, I hope you remember that one setback doesn't define you. I'll always be cheering for you and celebrating every little achievement you make.
+
+I also want to thank you for making me feel loved in your own ways. Thank you for the laughs, random conversations, little updates, sweet moments, and even the simplest things we share. I hope we get to create more memories together, experience more firsts, celebrate more milestones, and spend more birthdays side by side. I know we won't always have perfect days, and we might have misunderstandings along the way, but I hope we continue choosing to understand each other, communicate, and grow together.
+
+I hope I can be someone who brings you comfort and happiness, just as you bring those things into my life. I want to see you achieve everything you've been working for, and I hope that when those days finally come, I'll still be right there cheering you on. You deserve to experience all the good things life has to offer, and I hope you never settle for less than the happiness you deserve.
+
+Lastly, please know that I love you so much, Daddy. I'm grateful for every moment, every memory, and every opportunity to love you. I may not always find the right words to express how much I appreciate you, but I hope my actions remind you of it. Thank you for existing, for being you, and for being part of my life. 
+
+Happy birthday once again, my love! I hope this year treats you gently and gives you everything your heart has been wishing for. More birthdays, more achievements, more memories, and more years together. I love you always, Daddy! MWAHHH! ❤️
+          </p>
+
+         
+          <p class="letter-ending">
+            Happy birthday once again! ♡
+          </p>
+
+        </div>
+
+        <div class="signature">
+          With love,
+          <span>Caittttt ♡</span>
+        </div>
+
+      </div>
+
+      <div class="page-navigation">
+
+        <button class="secondary-button" data-go="song">
+          Back
+        </button>
+
+        <button class="green-button" data-go="welcome">
+          Read again ♡
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <footer class="site-footer">
+      made with love ♡
+    </footer>
+
+  </main>
+
+
+  <!-- WIN SCREEN -->
+  <div id="winModal" class="win-modal" hidden>
+
+    <div class="win-box">
+
+      <div class="win-flower">✿</div>
+
+      <h2>Well played!</h2>
+
+      <p>You won. Enjoy!</p>
+
+      <button id="openWebsite" class="green-button">
+        Continue ♡
+      </button>
+
+    </div>
+
+  </div>
+
+
+  <script type="module" src="script.js"></script>
+
+</body>
+</html>
